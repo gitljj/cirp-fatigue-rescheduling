@@ -1,4 +1,4 @@
-# A human-centric digital twin for dynamic scheduling: the trade-off between tardiness and fatigue
+# A human-centric digital twin for dynamic scheduling under fatigue-induced uncertainty
 
 Companion repository of the paper by Junjie Lin and Giovanni Lugaresi (Department of Mechanical Engineering,
 KU Leuven; Flanders Make at KU Leuven).
