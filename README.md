@@ -46,7 +46,7 @@ their nominal processing times; `rt`, `dt`, and `pjob` give the jobs' release ti
 ## Visualisation
 
 `visualisation/closed-loop-replay.html` replays 40 runs of the paper's trade-off experiment: the eight instances
-under closed-loop rescheduling (CLR) and under fatigue-aware selection (CLR-τ) at τ = 2, 5, 10, and 20%, first
+under closed-loop rescheduling (P2) and under fatigue-aware selection (P3) at τ = 2, 5, 10, and 20%, first
 replication. Download the file and open it in a web browser.
 
 ## Citation
